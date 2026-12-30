@@ -1,0 +1,8 @@
+# 포맷 대상에서 제외할 파일
+.next
+node_modules
+out
+build
+next-env.d.ts
+*.tsbuildinfo
+package-lock.json

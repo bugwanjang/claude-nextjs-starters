@@ -1,0 +1,14 @@
+{
+  "semi": false,
+  "singleQuote": false,
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "overrides": [
+    {
+      "files": ["src/app/**/*.{ts,tsx}", "next.config.ts", "eslint.config.mjs"],
+      "options": {
+        "semi": true
+      }
+    }
+  ]
+}
